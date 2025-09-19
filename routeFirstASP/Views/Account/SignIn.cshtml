@@ -1,0 +1,30 @@
+﻿@{
+    Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+
+<form id="authForm" class="card" novalidate>
+    <h1>Sign in</h1>
+    <p class="lead">Use your account credentials to sign in.</p>
+
+    <div class="row">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required />
+        <div id="emailError" class="error">Please enter a valid email.</div>
+    </div>
+
+    <div class="row">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required minlength="8" />
+        <div class="strength" aria-hidden="true"><i id="strengthBar"></i></div>
+        <div id="passwordError" class="error">Password must be at least 8 characters and contain letters and numbers.</div>
+        <div class="small">Minimum 8 characters. Use letters and numbers for stronger password.</div>
+    </div>
+
+    <div class="row checkbox-row">
+        <input id="agree" name="agree" type="checkbox" />
+        <label for="agree" style="margin:0;">I agree to the <a class="muted-link" href="#">terms &amp; privacy</a>.</label>
+    </div>
+    <div id="agreeError" class="error">You must accept the terms.</div>
+
+    <button id="submitBtn" type="submit" disabled>Sign in</button>
+</form>
